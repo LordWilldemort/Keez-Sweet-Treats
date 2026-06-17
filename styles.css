@@ -1,0 +1,86 @@
+.img1 {width: 80%;
+display:block;
+margin: 0 auto 25px auto;
+max-width: 350px;
+border: 3px solid rgb(178, 34, 154)}
+
+body {
+    background-color: #ddc690;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+}
+
+.keez {color:rgb(178, 34, 154);
+font-size: 4.5rem;
+text-shadow: 2px 2px 4px #13aed5;
+font-family: dancing script, cursive;
+text-align: center;
+margin-top: 30px;
+margin-bottom: 25px;}
+
+.pgraph {color: #00000;
+    font-size: 1.7rem;
+    text-align: center;
+    font-family: dancing script, cursive;
+    margin-top: 0px;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px #13aed5;}
+
+.order-btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 24px;
+    background-color: #e89cae;
+    color: #000000;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    font-weight: bold;}
+
+    .menu { text-align:center;
+    font-size: 1.2rem;
+    margin: 35px 20px;
+    }
+    .menu h2 {color: rgb(178, 34, 154);
+    font-size: 1.8rem;}
+
+    .menu-item {margin: 25px 15px;
+    padding:25px;
+    background-color: #e89cae;}
+
+    .biscoff-img {width: 80%;
+display:block;
+margin: 0 auto 25px auto;
+max-width: 250px;}
+
+.red-velvet-img {width: 80%;
+display:block;
+margin: 0 auto 25px auto;
+max-width: 250px;}
+
+.brownies-img {width: 80%;
+display:block;
+margin: 0 auto 25px auto;
+max-width: 250px;}
+max-width: 250px;}
+
+.price {color: #00000;
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: dancing script, cursive;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px #13aed5;
+    font-weight: bold;}
+
+    .OST {margin-bottom: 30px;}
+
+    form {text-align: center;
+margin-bottom: 30px;
+display: flex;
+flex-direction: column;
+align-items: center;}
+
+.order-now {text-align: center;
+text-decoration: solid underline;}

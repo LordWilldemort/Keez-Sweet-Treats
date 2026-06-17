@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keez Sweet Treats</title>
+</head>
+<body>
+    <h1 class="keez">Keez Sweet Treats</h1>
+    <img class="img1"src="KSS2.jpg" alt="Keez Sweet Treats">
+    <p class="pgraph">Made with Love, Baked to Perfection</p>
+    <hr>
+    <a href="#order-form" class="order-btn">Order Now</a>
+    <section class="menu">
+        <h2 class="OST">Our Sweet Treats</h2>
+        <div class="menu-item">
+            <h3 class="biscoff">Biscoff Cookie Pudding Cup</h3>
+            <img class="biscoff-img"src="KSS3.jpg" alt="Biscoff Cookie Pudding Cup">
+            <p>Delicious Biscoff cookies in a creamy pudding cup.</p>
+            <p class="price">Price: $7.00</p>
+        </div>
+        <div class="menu-item">
+            <h3 class="red-velvet">Red Velvet Pudding Cup</h3>
+                <img class="red-velvet-img" src="KSS4.jpg" alt="Red Velvet Pudding Cup">
+            <p>Rich red velvet flavor in a smooth pudding cup.</p>
+                <p class="price">Price: $7.00</p>
+        </div>
+        <div class="menu-item">
+            <h3 class="brownies">Classic Brownies Pudding Cup</h3>
+            <img class="brownies-img" src="KSS5.jpg" alt="Classic Brownies Pudding Cup">
+            <p>Decadent brownies in a creamy pudding cup.</p>
+            <p class="price">Price: $7.00</p>
+        </div>
+    </section>
+    <section id="order-form" class="order-form">
+        <h2 class="order-now">Place Your Order</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="treat">Select Treat:</label>
+            <select id="treat" name="treat" required>
+                <option value="">--Please choose an option--</option>
+                <option value="biscoff">Biscoff Cookie Pudding Cup</option>
+                <option value="red-velvet">Red Velvet Pudding Cup</option>
+                <option value="brownies">Classic Brownies Pudding Cup</option>
+            </select>
+            <button type="submit" class="submit-btn">Submit Order</button>
+        </form>
+</body>
+</html>
